@@ -1,0 +1,7 @@
+# Testado com Python 3.12. Todas já vêm instaladas no Google Colab.
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.10
+seaborn>=0.13
+scikit-learn>=1.6
+scipy>=1.14
